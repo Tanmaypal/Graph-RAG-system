@@ -1,0 +1,1 @@
+def traverse(query): return []
